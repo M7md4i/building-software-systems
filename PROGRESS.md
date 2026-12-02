@@ -72,6 +72,15 @@ Mark topics complete only after notes, practice and self-check are complete. No 
 
 ## Current topic: 01 — Client–Server
 
+### Lesson 01.1 — materials ready; study in progress
+
+- [ ] [Study fundamentals](01-foundations/01-client-server/notes/01-client-server-fundamentals.md)
+- [ ] [Execute and extend TCP lab](01-foundations/01-client-server/labs/tcp-request-response/README.md)
+- [ ] [Record learner results](01-foundations/01-client-server/labs/tcp-request-response/results.md)
+- [ ] [Complete assessment](01-foundations/01-client-server/assessments/01-client-server-fundamentals.md)
+
+### Remaining topic milestones
+
 - [ ] [Review notes](01-foundations/01-client-server/notes/client-server-architecture.md)
 - [ ] [Run HTTP/concurrency lab](01-foundations/01-client-server/labs/http-concurrency/README.md)
 - [ ] [Complete product API exercise](01-foundations/01-client-server/designs/product-api/README.md)
