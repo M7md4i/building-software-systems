@@ -1,46 +1,83 @@
-# Progress
+# Learning Progress
 
-Mark an item complete only after reviewing the notes, running the relevant experiment or design, and recording evidence. No completion is assumed.
+Mark topics complete only after notes, practice and self-check are complete. No completion is assumed.
 
-## Current milestone: Week 1
+## Phase 01 — Foundations
 
-- [ ] Day 01 — [Client–server notes](foundations/client-server/notes/client-server-architecture.md)
-- [ ] Day 01 — [HTTP and concurrency lab](foundations/client-server/labs/http-concurrency/README.md)
-- [ ] Day 01 — [Product API design exercise](foundations/client-server/designs/product-api/README.md)
-- [ ] Day 02 — DNS
-- [ ] Day 03 — TCP / UDP
-- [ ] Day 04 — HTTP / HTTPS
-- [ ] Day 05 — TLS
-- [ ] Week 1 review
+- [ ] [01 — Client Server](01-foundations/01-client-server/README.md)
+- [ ] [02 — Networking](01-foundations/02-networking/README.md)
+- [ ] [03 — Operating Systems](01-foundations/03-operating-systems/README.md)
+- [ ] [04 — Concurrency](01-foundations/04-concurrency/README.md)
+- [ ] [05 — API Design](01-foundations/05-api-design/README.md)
+- [ ] [06 — Databases](01-foundations/06-databases/README.md)
+- [ ] [07 — Caching](01-foundations/07-caching/README.md)
+- [ ] [08 — Messaging](01-foundations/08-messaging/README.md)
+- [ ] [09 — Scalability](01-foundations/09-scalability/README.md)
 
-## Weekly milestones
+## Phase 02 — Distributed Systems
 
-- [ ] Week 01 — Client-server, DNS, TCP/UDP, HTTP/TLS
-- [ ] Week 02 — Processes, threads, concurrency, async I/O
-- [ ] Week 03 — SQL, indexes, ACID, transactions
-- [ ] Week 04 — REST, gRPC, WebSockets, proxies
-- [ ] Week 05 — Load balancing, reverse proxies
-- [ ] Week 06 — Caching and CDN
-- [ ] Week 07 — Queues and event streaming
-- [ ] Week 08 — Replication, sharding, rate limiting
-- [ ] Week 09 — CAP, PACELC, consistency
-- [ ] Week 10 — Consensus, Raft, leader election
-- [ ] Week 11 — Distributed transactions and locks
-- [ ] Week 12 — Partitioning, clocks, fault tolerance
-- [ ] Week 13 — Modular monoliths and microservices
-- [ ] Week 14 — DDD, SOLID, design patterns
-- [ ] Week 15 — CQRS and event sourcing
-- [ ] Week 16 — Saga, outbox, decision trade-offs
-- [ ] Week 17 — Observability, SRE and SLOs
-- [ ] Week 18 — Resilience, timeouts, retries
-- [ ] Week 19 — Performance and load testing
-- [ ] Week 20 — Security, disaster recovery, cost
-- [ ] Week 21 — Distributed cache and message broker
-- [ ] Week 22 — Payments and reservations
-- [ ] Week 23 — Search and real-time messaging
-- [ ] Week 24 — Multi-region design and capstone
+- [ ] [10 — Consistency](02-distributed-systems/10-consistency/README.md)
+- [ ] [11 — Replication](02-distributed-systems/11-replication/README.md)
+- [ ] [12 — Partitioning](02-distributed-systems/12-partitioning/README.md)
+- [ ] [13 — Consensus](02-distributed-systems/13-consensus/README.md)
+- [ ] [14 — Distributed Transactions](02-distributed-systems/14-distributed-transactions/README.md)
+- [ ] [15 — Fault Tolerance](02-distributed-systems/15-fault-tolerance/README.md)
 
-## Learning log
+## Phase 03 — Software Architecture
 
-| Date | Topic | Evidence (link) | What I learned / next step |
+- [ ] [16 — Modular Monolith](03-software-architecture/16-modular-monolith/README.md)
+- [ ] [17 — Domain Driven Design](03-software-architecture/17-domain-driven-design/README.md)
+- [ ] [18 — Microservices](03-software-architecture/18-microservices/README.md)
+- [ ] [19 — Event Driven Architecture](03-software-architecture/19-event-driven-architecture/README.md)
+
+## Phase 04 — Production Engineering
+
+- [ ] [20 — Observability](04-production-engineering/20-observability/README.md)
+- [ ] [21 — Reliability](04-production-engineering/21-reliability/README.md)
+- [ ] [22 — Performance](04-production-engineering/22-performance/README.md)
+- [ ] [23 — Security](04-production-engineering/23-security/README.md)
+- [ ] [24 — Testing](04-production-engineering/24-testing/README.md)
+- [ ] [25 — Infrastructure](04-production-engineering/25-infrastructure/README.md)
+
+## Phase 05 — Data Engineering
+
+- [ ] [26 — Data Pipelines](05-data-engineering/26-data-pipelines/README.md)
+- [ ] [27 — Data Platforms](05-data-engineering/27-data-platforms/README.md)
+- [ ] [28 — Stream Processing](05-data-engineering/28-stream-processing/README.md)
+
+## Phase 06 — AI System Design
+
+- [ ] [29 — ML System Design](06-ai-system-design/29-ml-system-design/README.md)
+- [ ] [30 — LLM Architecture](06-ai-system-design/30-llm-architecture/README.md)
+- [ ] [31 — Vector Databases](06-ai-system-design/31-vector-databases/README.md)
+- [ ] [32 — RAG](06-ai-system-design/32-rag/README.md)
+- [ ] [33 — Inference Serving](06-ai-system-design/33-inference-serving/README.md)
+- [ ] [34 — Model Evaluation](06-ai-system-design/34-model-evaluation/README.md)
+- [ ] [35 — AI Agents](06-ai-system-design/35-ai-agents/README.md)
+- [ ] [36 — MLOps LLMOps](06-ai-system-design/36-mlops-llmops/README.md)
+
+## Phase 07 — End-to-End Systems
+
+- [ ] [37 — Url Shortener](07-end-to-end-systems/37-url-shortener/README.md)
+- [ ] [38 — Distributed Key Value Store](07-end-to-end-systems/38-distributed-key-value-store/README.md)
+- [ ] [39 — E Commerce](07-end-to-end-systems/39-e-commerce/README.md)
+- [ ] [40 — Payment System](07-end-to-end-systems/40-payment-system/README.md)
+- [ ] [41 — Real Time Messaging](07-end-to-end-systems/41-real-time-messaging/README.md)
+- [ ] [42 — Search System](07-end-to-end-systems/42-search-system/README.md)
+- [ ] [43 — Video Streaming](07-end-to-end-systems/43-video-streaming/README.md)
+
+## Phase 08 — Real-World Case Studies
+
+- [ ] [44 — Discord Message Storage](08-case-studies/44-discord-message-storage/README.md)
+
+## Current topic: 01 — Client–Server
+
+- [ ] [Review notes](01-foundations/01-client-server/notes/client-server-architecture.md)
+- [ ] [Run HTTP/concurrency lab](01-foundations/01-client-server/labs/http-concurrency/README.md)
+- [ ] [Complete product API exercise](01-foundations/01-client-server/designs/product-api/README.md)
+- [ ] Record observations and pass self-check.
+
+## Evidence log
+
+| Date | Topic | Evidence | Findings / next step |
 | --- | --- | --- | --- |
