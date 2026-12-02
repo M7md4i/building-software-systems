@@ -31,7 +31,7 @@ Suggested pace: 24 weeks, about 12 hours per week. Adjust to understanding, not 
 
 ## Week 1 — daily sequence
 
-- Day 1: [Client–server architecture](notes/fundamentals/client-server-architecture.md) + [HTTP concurrency lab](mini-labs/client-server/README.md).
+- Day 1: [Client–server architecture](foundations/client-server/notes/client-server-architecture.md) + [HTTP concurrency lab](foundations/client-server/labs/http-concurrency/README.md).
 - Day 2: DNS.
 - Day 3: TCP and UDP.
 - Day 4: HTTP and HTTPS.
@@ -44,3 +44,7 @@ Suggested pace: 24 weeks, about 12 hours per week. Adjust to understanding, not 
 REST API → URL shortener → distributed key-value store → e-commerce system → observable and resilient backend → payment system simulation.
 
 Study references: [Resources](resources/README.md). Track evidence in [PROGRESS.md](PROGRESS.md).
+
+## Optional specialization tracks
+
+After core foundations, explore [AI system design](ai-system-design/README.md) and [data engineering](data-engineering/README.md). These are additional tracks, not completed milestones or requirements for the original 24-week plan.

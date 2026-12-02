@@ -4,9 +4,9 @@ Mark an item complete only after reviewing the notes, running the relevant exper
 
 ## Current milestone: Week 1
 
-- [ ] Day 01 — [Client–server notes](notes/fundamentals/client-server-architecture.md)
-- [ ] Day 01 — [HTTP and concurrency lab](mini-labs/client-server/README.md)
-- [ ] Day 01 — [Product API design exercise](system-designs/product-api/README.md)
+- [ ] Day 01 — [Client–server notes](foundations/client-server/notes/client-server-architecture.md)
+- [ ] Day 01 — [HTTP and concurrency lab](foundations/client-server/labs/http-concurrency/README.md)
+- [ ] Day 01 — [Product API design exercise](foundations/client-server/designs/product-api/README.md)
 - [ ] Day 02 — DNS
 - [ ] Day 03 — TCP / UDP
 - [ ] Day 04 — HTTP / HTTPS

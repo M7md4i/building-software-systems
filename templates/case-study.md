@@ -13,3 +13,13 @@
 ## Lessons learned
 
 ## Facts vs interpretation / unknowns
+
+## Reconstruction scope and assumptions
+
+## Proposed local architecture and implementation plan
+
+## Tests, load profile and failure experiments
+
+## Actual measured results and comparison
+
+## Limitations and next steps
